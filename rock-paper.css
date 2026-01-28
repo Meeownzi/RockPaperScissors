@@ -1,0 +1,73 @@
+.body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #89f7fe, #66a6ff);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.p {
+    color: #fff;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    font-size: 25px;
+    font-weight: bolder;
+}
+
+button{
+    font-size: 20px;
+    padding: 15px 25px;
+    margin: 10px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+    color: white;
+}
+
+button:hover {
+    transform: scale(1.1);
+    opacity: 0.9;
+}
+
+button.rock {
+    background-color: #ff7675;
+}
+button.paper {
+    background-color: #0099ff;
+}
+button.scissors {
+    background-color: #13a700;
+}
+.m{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.result {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+    background: rgba(0,0,0,0.3);
+    display: inline-block;
+    padding: 15px 30px;
+    border-radius: 15px;
+    width: 400px;
+    margin-top: 20px;
+}
+.scoreboard {
+    margin-top: 20px;
+    font-size: 20px;
+    color: #fff;
+    background: rgba(0,0,0,0.4);
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 12px;
+}
